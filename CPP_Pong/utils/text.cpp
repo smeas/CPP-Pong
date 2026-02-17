@@ -11,6 +11,7 @@ void Text::UpdateText(SDL_Renderer* renderer, TTF_Font* font, const std::string&
 	if (surface == nullptr)
 	{
 		SDL_Log("TTF_RenderText_Solid failed: %s", SDL_GetError());
+		return;
 	}
 
 	// Upload the image to the GPU by creating a texture from it.
@@ -19,6 +20,7 @@ void Text::UpdateText(SDL_Renderer* renderer, TTF_Font* font, const std::string&
 	{
 		SDL_Log("SDL_CreateTextureFromSurface failed: %s", SDL_GetError());
 		SDL_DestroySurface(surface);
+		return;
 	}
 
 	mRect = SDL_FRect{0, 0, (float)surface->w, (float)surface->h};
