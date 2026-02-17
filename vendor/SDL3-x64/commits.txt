@@ -1,0 +1,8 @@
+SDL             10b524c7ccae6832ccd5106d409beb412b1e83f3              
+SDL_image       579c839e7be16616749fa806ab35045297c898c7       
+SDL_mixer       37b2f3325a0fb1e98ba265aa38826aa9e16624fb       
+SDL_ttf         053bbc89517471427748a082583c9eada55c07b5         
+SDL_rtf         0bdba67b48e67f2c7d80a08720dcce8b54b01018         
+SDL_net         92022dc5f604b435e346cf6d56cd80cf05271815         
+SDL_shadercross 7b7365a86611b2a7b6462e521cf1c43a037d0970 
+SDL2_compat     c8cb7c746558c2472122dc4315ea9c19be7e13a2     

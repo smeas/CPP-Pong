@@ -1,0 +1,9 @@
+#include "Game.h"
+
+int main()
+{	
+	Game game(960, 720);
+	game.Run();
+
+	return 0;
+}
