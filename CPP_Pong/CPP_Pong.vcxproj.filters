@@ -13,14 +13,14 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="utilities">
+      <UniqueIdentifier>{60fc7089-bdc1-4532-a81e-8222096d7276}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utilities\Sources">
+      <UniqueIdentifier>{888cfbcb-c1b5-4c5d-a753-f1b02484b0c4}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="CPPong.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Rect.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="Paddle.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -30,40 +30,55 @@
     <ClCompile Include="Game.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\image.cpp">
+      <Filter>utilities\Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\sound.cpp">
+      <Filter>utilities\Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\text.cpp">
+      <Filter>utilities\Sources</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Vec2.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Rect.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="Paddle.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Ball.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Thing.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Clock.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="mathutil.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="Game.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="image.h">
+    <ClInclude Include="Sprite.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="text.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="utils\Clock.h">
+      <Filter>utilities</Filter>
     </ClInclude>
-    <ClInclude Include="sound.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="utils\image.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\math.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\Rect.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\sound.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\text.h">
+      <Filter>utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\Vec2.h">
+      <Filter>utilities</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
