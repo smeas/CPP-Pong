@@ -36,10 +36,15 @@ void Text::Draw(const Vec2& position, const TextAlign alignment) const
 
 	SDL_FRect destRect = {position.x, position.y, (mRect.w), (mRect.h)};
 
-	if (alignment == TEXT_ALIGN_RIGHT)
+	if (alignment == TEXT_ALIGN_TOP_RIGHT)
+	{
 		destRect.x -= mRect.w;
+	}
 	else if (alignment == TEXT_ALIGN_CENTER)
+	{
 		destRect.x -= mRect.w / 2.0f;
+		destRect.y -= mRect.h / 2.0f;
+	}
 
 	SDL_RenderTexture(mRenderer, mTexture, &mRect, &destRect);
 }

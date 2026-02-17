@@ -8,8 +8,8 @@
 /// Constants for use with the Text object or DrawText function.
 enum TextAlign
 {
-	TEXT_ALIGN_LEFT,
-	TEXT_ALIGN_RIGHT,
+	TEXT_ALIGN_TOP_LEFT,
+	TEXT_ALIGN_TOP_RIGHT,
 	TEXT_ALIGN_CENTER,
 };
 
@@ -38,7 +38,7 @@ public:
 					const SDL_Color& color = {255, 255, 255, 255});
 
 	/// Draw the text object.
-	void Draw(const Vec2& position, const TextAlign alignment = TEXT_ALIGN_LEFT) const;
+	void Draw(const Vec2& position, const TextAlign alignment = TEXT_ALIGN_TOP_LEFT) const;
 
 	void Destroy();
 
@@ -79,5 +79,5 @@ void DrawText(
 	TTF_Font* font,
 	const std::string& string,
 	const Vec2& position,
-	const TextAlign alignment = TEXT_ALIGN_LEFT,
+	const TextAlign alignment = TEXT_ALIGN_TOP_LEFT,
 	const SDL_Color& color = {255, 255, 255, 255});

@@ -266,14 +266,13 @@ void Game::Draw()
 	// Draw score.
 	{
 		const Vec2 topCenter = Vec2((float)mWidth / 2.0f, 10);
-		DrawText(mRenderer, mBitFont, std::to_string(mScore[SIDE_LEFT]), topCenter - Vec2(15, 0), TEXT_ALIGN_RIGHT);
-		DrawText(mRenderer, mBitFont, std::to_string(mScore[SIDE_RIGHT]), topCenter + Vec2(25, 0), TEXT_ALIGN_LEFT);
+		DrawText(mRenderer, mBitFont, std::to_string(mScore[SIDE_LEFT]), topCenter - Vec2(15, 0), TEXT_ALIGN_TOP_RIGHT);
+		DrawText(mRenderer, mBitFont, std::to_string(mScore[SIDE_RIGHT]), topCenter + Vec2(25, 0), TEXT_ALIGN_TOP_LEFT);
 	}
 
 	if (mPaused)
 	{
-		mPausedText.Draw(Vec2(((float)mWidth - mPausedText.mRect.w) / 2.0f + 5,
-		                      ((float)mHeight - mPausedText.mRect.h) / 2.0f));
+		mPausedText.Draw(Vec2((float)mWidth, (float)mHeight) / 2.0f, TEXT_ALIGN_CENTER);
 	}
 }
 
